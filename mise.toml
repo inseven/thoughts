@@ -1,6 +1,6 @@
 [tools]
 
-python = "3.15.2"
+python = "3.15.3"
 ruby = "4.0.10"
 uv = "latest"
 
